@@ -1,0 +1,8 @@
+{
+  "DGS10": {
+    "value": 4.34,
+    "as_of": "2025-08-18",
+    "tenor": "10Y",
+    "source": "pdr-fred"
+  }
+}

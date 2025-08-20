@@ -1,0 +1,42 @@
+{
+  "baseline": {
+    "MAE": 0.0,
+    "MSE": 0.0,
+    "R2": 1.0
+  },
+  "model": {
+    "MAE": 68.36657674437912,
+    "MSE": 11573.590678015373,
+    "R2": 0.1007094347973021
+  },
+  "selected_features": [
+    "Cash And Cash Equivalents",
+    "End Cash Position",
+    "Invested Capital",
+    "Net Income From Continuing Operation Net Minority Interest",
+    "Net Income Including Noncontrolling Interests",
+    "Net Tangible Assets",
+    "Operating Revenue",
+    "Pretax Income",
+    "Tangible Book Value",
+    "Total Equity Gross Minority Interest",
+    "Total Revenue",
+    "amount",
+    "bond_yield",
+    "credit_curvature",
+    "credit_level",
+    "credit_slope",
+    "price",
+    "riskless_curvature",
+    "riskless_level",
+    "riskless_slope"
+  ],
+  "forced_features": [
+    "credit_curvature",
+    "credit_level",
+    "credit_slope",
+    "riskless_curvature",
+    "riskless_level",
+    "riskless_slope"
+  ]
+}
